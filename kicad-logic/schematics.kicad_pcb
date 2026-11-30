@@ -20232,6 +20232,7 @@
 		)
 	)
 	(gr_text "Stepper\nRight 1"
+		(locked yes)
 		(at 229 64.6 0)
 		(layer "F.SilkS")
 		(uuid "0c4678e3-99ef-4eec-a7d7-9df97510c261")
