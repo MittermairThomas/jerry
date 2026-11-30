@@ -1,11 +1,11 @@
-#include "../config.h"
+#include "../main.h"
 
 void foo(void);
 
 int main(void) {
     //DEC/DEF 
     //char sData[16] = {'\0'};
-
+    
     //int16_t dist = 0;
     //INIT
     //initDebug();
@@ -26,8 +26,13 @@ int main(void) {
     //---
     
     //stepperSetDir(BACKWARD);
-   
+
     while (1) {
+        scanWalls();
+        //Wenn kein näheres feld ist
+            //floodFill();
+        //Else
+            //advance()
     }
 
     while(1);

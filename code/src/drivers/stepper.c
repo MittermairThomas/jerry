@@ -1,4 +1,4 @@
-#include "../../config.h"
+#include "../../main.h"
 
 //DEF
 struct Stepper sStepperRight;
@@ -93,8 +93,4 @@ void step(struct Stepper* _psStepper) {
             *(_psStepper->pPort) &= ~(1<<_psStepper->aIn2);
             break; 
     }
-}
-
-void advance(void) {
-    stepperSetDir(FORWARD);
 }

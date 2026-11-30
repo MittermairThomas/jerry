@@ -1,4 +1,4 @@
-#include "../../config.h"
+#include "../../main.h"
 
 void initTwi(void) {
     TWBR0 = 72; //100kHz

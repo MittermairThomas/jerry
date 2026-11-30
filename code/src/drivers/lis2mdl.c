@@ -1,4 +1,4 @@
-#include "../../config.h"
+#include "../../main.h"
 
 struct LisData sLis = {0};
 

@@ -1,7 +1,7 @@
 #ifndef UART_H
 #define UART_H
 
-#include "../../config.h"
+#include "../../main.h"
 
 #ifndef F_CPU
 #error F_CPU not defined

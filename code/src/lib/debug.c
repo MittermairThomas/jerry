@@ -1,4 +1,4 @@
-#include "../../config.h"
+#include "../../main.h"
 
 void initDebug(void) {
     DDRE |= 0x0F;

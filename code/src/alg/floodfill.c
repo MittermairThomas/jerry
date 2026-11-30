@@ -1,4 +1,4 @@
-#include "../../config.h"
+#include "../../main.h"
 
 struct Tile* aRingBuffer[100] = {0};
 uint8_t head = 0;
@@ -7,7 +7,7 @@ uint8_t tail = 0;
 void advance(int8_t _dir) {
     //Blockierende schleife bis die mause den
     //Zielwinkel erreicht
-    switch (_dir - mouse.orientation) {
+    switch (_dir - sMouse.orientation) {
         case -2:
         case 2:
 
@@ -92,7 +92,7 @@ struct Tile* pullFromBuffer(void) {
     return ret;
 }
 
-void floodfill(void) {
+void floodFill(void) {
     uint8_t i = 0;
     uint8_t minDistance = 255;
 
